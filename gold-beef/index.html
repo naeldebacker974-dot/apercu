@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Gold Beef · Steakhouse halal, Marseille</title>
+<meta name="description" content="Gold Beef, steakhouse halal à Marseille 4e. Viandes maturées, Wagyu d'Australie, Tomahawk, cuisson à la flamme. Ouvert tous les soirs dès 18h30.">
+<meta name="theme-color" content="#0a0806">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-word"><span>G</span><span>O</span><span>L</span><span>D</span><span class="sp"></span><span>B</span><span>E</span><span>E</span><span>F</span></div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Gold Beef, accueil">
+    <img src="https://goldbeef.fr/_astro/gold-beef-logo.Dhy6wPdx.webp" alt="Gold Beef" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-txt',textContent:'GOLD BEEF'}))">
+  </a>
+  <nav class="nav-links" aria-label="Navigation">
+    <a href="#rituel">Le rituel</a>
+    <a href="#gold">Version Gold</a>
+    <a href="#carte">La carte</a>
+    <a href="#lieu">Le lieu</a>
+  </nav>
+  <div class="nav-cta">
+    <a href="tel:+33491818571" class="btn-ghost nav-tel">04 91 81 85 71</a>
+    <a href="#reserver" class="btn-gold">Réserver</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="https://goldbeef.fr/_astro/gold-beef-hero-viande-mobile.7WUG2yyg.webp" alt="Côte de bœuf tranchée servie chez Gold Beef Marseille" class="hero-img">
+      <div class="hero-shade"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="kicker reveal">Viandes maturées · Wagyu · Tomahawk</p>
+      <h1 class="hero-title">
+        <span class="line"><span>La référence</span></span>
+        <span class="line"><span class="gold-txt">viande</span></span>
+        <span class="line"><span>à Marseille.</span></span>
+      </h1>
+      <p class="hero-sub reveal">Steakhouse halal. Belles pièces, cuisson à la flamme, grandes tablées. Tous les soirs dès 18h30.</p>
+      <div class="hero-ctas reveal">
+        <a href="#reserver" class="btn-gold big">Réserver une table</a>
+        <a href="#carte" class="btn-ghost big">Voir la carte</a>
+      </div>
+    </div>
+    <div class="hero-status" id="status"><i></i><span>Horaires</span></div>
+    <div class="scroll-hint"><span>Scroll</span><i></i></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Halal de l’entrée au dessert</span><b>✦</b><span>Dry Aged</span><b>✦</b><span>Wagyu d’Australie grade 4/5</span><b>✦</b><span>Tomahawk</span><b>✦</b><span>Cuisson à la flamme</span><b>✦</b><span>Cave de maturation</span><b>✦</b>
+    <span>Halal de l’entrée au dessert</span><b>✦</b><span>Dry Aged</span><b>✦</b><span>Wagyu d’Australie grade 4/5</span><b>✦</b><span>Tomahawk</span><b>✦</b><span>Cuisson à la flamme</span><b>✦</b><span>Cave de maturation</span><b>✦</b>
+  </div></div>
+
+  <!-- MANIFESTE -->
+  <section class="manifeste">
+    <p class="big-quote" data-split>Une adresse où l’on s’installe pour le plaisir de la table. Une salle qui vit, une carte qu’on prend le temps de partager, et la viande au centre de tout.</p>
+  </section>
+
+  <!-- RITUEL : scroll horizontal -->
+  <section class="rituel" id="rituel">
+    <div class="rituel-sticky">
+      <div class="rituel-head">
+        <p class="kicker">En cuisine</p>
+        <h2 class="h2">Le caractère du <span class="gold-txt">Dry Aged</span>,<br>travaillé jusqu’à l’assiette.</h2>
+      </div>
+      <div class="rituel-track" id="rituelTrack">
+        <article class="step">
+          <div class="step-img"><img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-planche-marinee.C6mPBDEt.webp" alt="Viande marinée sur planche Gold Beef"></div>
+          <div class="step-txt"><span class="step-n">01</span><h3>Maturer</h3><p>La maturation prend du temps. Elle donne une viande plus tendre et un goût plus profond. Les pièces reposent en cave de maturation avant de passer en cuisine.</p></div>
+        </article>
+        <article class="step">
+          <div class="step-img"><img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-chef-sel.BxM3lFKE.webp" alt="Chef Gold Beef assaisonnant la viande"></div>
+          <div class="step-txt"><span class="step-n">02</span><h3>Assaisonner</h3><p>Chaque pièce est assaisonnée à la main, juste ce qu’il faut pour laisser parler le produit.</p></div>
+        </article>
+        <article class="step">
+          <div class="step-img"><img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-chef-flamme-client.y8-RCuZ1.webp" alt="Cuisson à la flamme chez Gold Beef Marseille"></div>
+          <div class="step-txt"><span class="step-n">03</span><h3>Saisir à la flamme</h3><p>Grillée à la flamme, puis laissée au repos. Le geste qui fait toute la différence.</p></div>
+        </article>
+        <article class="step">
+          <div class="step-img"><img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-assiette-partager-client.zHR6q5hm.webp" alt="Assiette de viande à partager chez Gold Beef Marseille"></div>
+          <div class="step-txt"><span class="step-n">04</span><h3>Trancher, partager</h3><p>Tranchée, dressée, servie au bon moment, avec sauces maison et garnitures. Au milieu de la table.</p></div>
+        </article>
+      </div>
+      <div class="rituel-progress"><i id="rituelBar"></i></div>
+    </div>
+  </section>
+
+  <!-- VERSION GOLD -->
+  <section class="gold" id="gold">
+    <div class="gold-inner">
+      <p class="kicker">La signature de la maison</p>
+      <h2 class="h2 huge"><span class="gold-txt shine">Passez</span><br>en version Gold.</h2>
+      <p class="lead">Sur la carte, la plupart des plats existent en deux versions : classique, ou recouverte d’or. Basculez pour voir.</p>
+      <div class="gold-demo">
+        <div class="gold-card" id="goldCard">
+          <img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-burgers.BDBQsegr.webp" alt="Burgers servis chez Gold Beef Marseille">
+          <div class="gold-foil" aria-hidden="true"></div>
+          <div class="gold-card-txt">
+            <span class="gc-name">Le Filet de bœuf</span>
+            <span class="gc-price"><span class="price" data-c="21" data-g="41">21 €</span></span>
+          </div>
+        </div>
+        <div class="toggle-wrap">
+          <span>Classique</span>
+          <button class="toggle" id="goldToggle" role="switch" aria-checked="false" aria-label="Afficher les prix version Gold"><i></i></button>
+          <span class="gold-txt">Gold</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PARTAGER -->
+  <section class="partage" id="partage">
+    <div class="wrap">
+      <p class="kicker">À partager</p>
+      <h2 class="h2">Pour les grandes tablées.</h2>
+      <p class="lead">Des formats pensés pour être posés au milieu de la table, de 1 à 5 personnes.</p>
+      <div class="partage-grid" id="partageGrid"></div>
+      <div class="pieces" id="pieces"></div>
+    </div>
+  </section>
+
+  <!-- CARTE -->
+  <section class="carte" id="carte">
+    <div class="wrap">
+      <div class="carte-head">
+        <div>
+          <p class="kicker">La carte</p>
+          <h2 class="h2">Une carte halal pensée<br>pour les amateurs de viande.</h2>
+        </div>
+        <div class="toggle-wrap small">
+          <span>Classique</span>
+          <button class="toggle" id="goldToggle2" role="switch" aria-checked="false" aria-label="Afficher les prix version Gold"><i></i></button>
+          <span class="gold-txt">Gold</span>
+        </div>
+      </div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="carte-body">
+        <div class="carte-visual"><img id="carteImg" alt="" src=""><div class="carte-visual-cap" id="carteCap"></div></div>
+        <div class="carte-list" id="carteList" role="tabpanel"></div>
+      </div>
+      <div class="extras">
+        <div><h4>Garnitures</h4><p id="garn"></p><small>Supplément garniture 5 €</small></div>
+        <div><h4>Sauces maison</h4><p id="sauc"></p><small>Supplément sauce 3 €</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LE LIEU -->
+  <section class="lieu" id="lieu">
+    <div class="lieu-img"><img loading="lazy" src="https://goldbeef.fr/_astro/gold-beef-table.DvF_b78y.webp" alt="Salle et table chez Gold Beef Marseille"></div>
+    <div class="lieu-txt">
+      <p class="kicker">Le restaurant</p>
+      <h2 class="h2">Halal, de la première<br>entrée au dessert.</h2>
+      <p>Des tables confortables, une salle animée sans excès, et une carte qui se savoure sans se presser. Dîners de famille, soirées entre amis, grands groupes : on vous installe.</p>
+      <div class="infos">
+        <div><h4>Adresse</h4><p>70 boulevard de la Libération<br>13004 Marseille</p><a href="https://www.google.com/maps/search/?api=1&query=Gold+Beef+70+Boulevard+de+la+Lib%C3%A9ration+13004+Marseille" target="_blank" rel="noopener" class="link">Itinéraire →</a></div>
+        <div><h4>Horaires</h4>
+          <ul class="hours" id="hours">
+            <li data-d="1"><span>Lundi</span><span>18h30 – 00h</span></li>
+            <li data-d="2"><span>Mardi</span><span>18h30 – 00h</span></li>
+            <li data-d="3"><span>Mercredi</span><span>18h30 – 00h</span></li>
+            <li data-d="4"><span>Jeudi</span><span>18h30 – 00h</span></li>
+            <li data-d="5"><span>Vendredi</span><span>18h30 – 00h</span></li>
+            <li data-d="6"><span>Samedi</span><span>18h30 – 02h</span></li>
+            <li data-d="0"><span>Dimanche</span><span>18h30 – 00h</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL -->
+  <section class="social">
+    <p class="kicker">Le spectacle continue</p>
+    <a class="social-big" href="https://www.instagram.com/goldbeef13" target="_blank" rel="noopener">@goldbeef13</a>
+    <div class="social-row">
+      <a href="https://www.instagram.com/goldbeef13" target="_blank" rel="noopener" class="btn-ghost">Instagram</a>
+      <a href="https://www.tiktok.com/@goldbeef.13?lang=fr" target="_blank" rel="noopener" class="btn-ghost">TikTok</a>
+    </div>
+  </section>
+
+  <!-- RÉSERVATION -->
+  <section class="reserver" id="reserver">
+    <div class="wrap narrow">
+      <p class="kicker">Réservation</p>
+      <h2 class="h2">Votre table chez <span class="gold-txt">Gold Beef</span>.</h2>
+      <p class="lead">Envoyez votre demande, l’équipe vous recontacte pour confirmer la disponibilité. Pour ce soir, le plus simple reste d’appeler.</p>
+      <form class="form" id="form">
+        <label><span>Nom complet</span><input name="nom" required autocomplete="name"></label>
+        <label><span>Téléphone</span><input name="tel" type="tel" required autocomplete="tel"></label>
+        <label><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        <label><span>Couverts</span>
+          <div class="stepper"><button type="button" data-s="-1" aria-label="Moins">−</button><input name="couverts" value="2" inputmode="numeric" aria-label="Nombre de couverts"><button type="button" data-s="1" aria-label="Plus">+</button></div>
+        </label>
+        <label><span>Date</span><input name="date" type="date" required></label>
+        <label><span>Heure</span>
+          <select name="heure" id="heure"></select>
+        </label>
+        <label class="full"><span>Message</span><textarea name="message" rows="3" placeholder="Anniversaire, grande tablée, version Gold…"></textarea></label>
+        <div class="full form-foot">
+          <button class="btn-gold big" type="submit">Envoyer la demande</button>
+          <a href="tel:+33491818571" class="btn-ghost big">Appeler le 04 91 81 85 71</a>
+        </div>
+        <p class="full form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-word" aria-hidden="true">GOLD BEEF</div>
+  <div class="footer-cols">
+    <div><h4>Gold Beef</h4><p>Viande grillée d’exception<br>Cave de maturation<br>Restaurant halal</p></div>
+    <div><h4>Contact</h4><p><a href="tel:+33491818571">04 91 81 85 71</a><br><a href="mailto:contact@goldbeef.fr">contact@goldbeef.fr</a><br>70 bd de la Libération, 13004 Marseille</p></div>
+    <div><h4>Ouvert tous les soirs</h4><p>Lun – ven, dim : 18h30 – 00h<br>Samedi : 18h30 – 02h</p></div>
+    <div><h4>Suivre</h4><p><a href="https://www.instagram.com/goldbeef13" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.tiktok.com/@goldbeef.13?lang=fr" target="_blank" rel="noopener">TikTok</a></p></div>
+  </div>
+  <p class="footer-legal">© 2026 Gold Beef · Mentions légales · Confidentialité</p>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:+33491818571">Appeler</a>
+  <a href="#carte">Carte</a>
+  <a href="#reserver" class="on">Réserver</a>
+</div>
+
+<script src="assets/lenis.min.js"></script>
+<script src="assets/app.js" type="module"></script>
+</body>
+</html>
